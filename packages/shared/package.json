@@ -17,9 +17,9 @@
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/node": "^22.15.32",
-    "next": "^15.1.6",
-    "typescript": "^5.8.3"
+    "@types/node": "^25.0.2",
+    "next": "^16.0.10",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "apify": "^3.4.2"
